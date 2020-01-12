@@ -5,5 +5,5 @@ RentMyCar is an application which provides the possibility to make your own pers
 # Roles in the team 
 * [ilhangin](https://github.com/ilhangin) - working on HTML and CSS structure
 * [eylulgokce](https://github.com/eylulgokce) - supervising HTML and CSS structure (main programmer)
-* [lksjgr](https://github.com/lksjgr) - coordinating wiki and issues and building HTML starting structure
+* [lksjgr](https://github.com/lksjgr) - coordinating wiki, issues, Kanban and contribution guidelines and building HTML starting structure
 * [albert143](https://github.com/albert143) - working on HTML and building CSS starting structure
