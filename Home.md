@@ -17,3 +17,14 @@ RentMyCar is an application which provides the possibility to make your own pers
 * 07.01.2020 - 09.01.2020 : Implementing all pages and fine-tuning layout, structure and style. (09.01.2020 was a team meeting. Getting the final layout and style done was an substantial step so we decided to meet in person to be able to discuss unclarities and to satisfy every member of the team with the final outcome of our work)
 
 * 11.01.2020 - 13.01.2020 : Filling the website with content. Adding pictures to make the overall appearance of our website more appealing as well as filling every page with text.
+
+# Explaining our "Kanban"
+We have four columns in our project board which are: "to do", "in planning", "in progress" and finally. "implemented". 
+### To Do
+We used this column to declare issues and make every other team member aware of it.
+### In Planning
+Once everybody became aware of a newly opened issue, we moved it to in planning. In this state our Kanban-coordinator made sure who was responsible for solving a certain issue. He therefor assigned at least on team member to to the issue.
+### In Progress
+Once the assignees were declared, they could start working on the issue. The first one of the assignees who would start working on it, had to move it to "in progress". It remained in this state until everybody of the assignees was done working on the issue and came up with an solution for their part.
+### Implemented
+Once the html and css supervisor confirmed the solution, it was the Kanban-coordinator's job to move the issue to it's last state which was "implemented". Issues in this state are regarded as successfully closed.
