@@ -19,7 +19,7 @@ RentMyCar is an application which provides the possibility to make your own pers
 * 11.01.2020 - 13.01.2020 : Filling the website with content. Adding pictures to make the overall appearance of our website more appealing as well as filling every page with text.
 
 # Explaining our "Kanban"
-We have four columns in our project board which are: "to do", "in planning", "in progress" and finally. "implemented". 
+We have four columns in our project board which are: "to do", "in planning", "in progress" and finally "implemented". 
 ### To Do
 We used this column to declare issues and make every other team member aware of it.
 ### In Planning
