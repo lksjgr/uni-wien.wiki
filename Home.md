@@ -7,3 +7,8 @@ RentMyCar is an application which provides the possibility to make your own pers
 * [eylulgokce](https://github.com/eylulgokce) - supervising HTML and CSS structure (main programmer)
 * [lksjgr](https://github.com/lksjgr) - coordinating wiki, issues, Kanban and contribution guidelines and building HTML starting structure
 * [albert143](https://github.com/albert143) - working on HTML and building CSS starting structure
+# Documentation
+* 16.12.2019 : Meeting to discuss structure and layout of the webpage
+* 06.01.2020 : Starting to implement the starting structure and layout
+* 07.01.2020 - 09.01.2020 : Implementing all pages and fine-tuning layout, structure and style (09.01.2020 was a team meeting. Getting the final layout and style done was an important step so we decided to meet in person to be able to discuss unclarities and make every member of the team happy with the final outcome of our work)
+11.01.2020 - 13.01.2020 : Filling the website with content. Adding pictures to make the overall appearance of our website more appealing as well as filling every page with text.
